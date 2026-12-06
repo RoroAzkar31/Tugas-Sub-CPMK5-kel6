@@ -1,0 +1,12 @@
+===== Data 100 =====
+Memori: 400 byte
+BubbleSort    : 0.00013575 detik
+
+===== Data 500 =====
+Memori: 2000 byte
+BubbleSort    : 0.00366909 detik
+
+===== Data 1000 =====
+Memori: 4000 byte
+BubbleSort    : 0.01486959 detik
+
