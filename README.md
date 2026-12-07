@@ -14,4 +14,5 @@ Ika Rahmawati (1251170165)
 -1 Orang Membuat laporan/proposal untuk menyajikan hasil penelitian
 
 ## *5 Desember menyelesaikan revisi coding Bubble sorting, Insertion sorting, dam Selection sorting*
-## *6 Desember mengganti revisi proposal/laporan dan mengganti grafik*
+## *6 Desember mengganti revisi proposal/laporan, mengganti grafik dan membuat google slide*
+
